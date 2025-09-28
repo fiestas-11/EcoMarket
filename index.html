@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="menu container">
+            <a href="#" class="logo">EcoMarket</a>
+            <input type="checkbox" id="menu" />
+            <label for="menu">
+                <img src="images/menu.png" class="menu-icono" alt="menu">
+            </label>
+            <nav class="navbar">
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#productos">Productos</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+            <div>
+                <ul>
+                    <li class="submenu">
+                        <img id="img-carrito" src="images/car.svg" alt="car">
+                        <div id="carrito">
+                            <table id="lista-carrito">
+                                <thead>
+                                    <tr>
+                                        <th>Imagen</th>
+                                        <th>Nombre</th>
+                                        <th>Precio</th>
+                                    </tr>
+                                </thead>
+                                <tbody></tbody>
+                            </table>
+                            <a href="#" id="vaciar-carrito" class="btn-3">Vaciar Carrito</a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="header-content container">
+            <header id="inicio" class="header">
+            <div class="header-txt">
+                <span>Bienvenido a nuestra tienda</span>
+                <h1>Ofertas especiales</h1>
+                <p>
+                Descubre nuestras ofertas especiales pensadas para ti. En EcoMarket trabajamos con productos frescos, 
+                orgánicos y de calidad premium, directamente de agricultores locales. Aprovecha los descuentos exclusivos 
+                de esta temporada y disfruta de una experiencia de compra saludable, sostenible y al mejor precio.
+                </p>
+                <div class="butons">
+                     <a href="#" class="btn-1">informacion</a>
+                     <a href="#" class="btn-1">leer mas</a>
+                </div>
+            </div>
+            <div class="header-img">
+                <img src="images/bag.png" alt="">
+            </div>
+            </header>        
+        </div>
+    </header>
+    <section id="servicios" class="oferts container">
+    <section class="oferts container">
+    <div class="ofert-1 b1">
+        <div class="ofert-txt">
+            <h3>Frutas frescas de temporada</h3>
+            <a href="#">Ver detalles</a>
+        </div>
+        <div class="ofert-img">
+            <img src="images/s1.png" alt="Frutas frescas">
+        </div>
+    </div>
+
+    <div class="ofert-1 b2">
+        <div class="ofert-txt">
+            <h3>Verduras 100% orgánicas</h3>
+            <a href="#">Ver detalles</a>
+        </div>
+        <div class="ofert-img">
+            <img src="images/s2.png" alt="Verduras orgánicas">
+        </div>
+    </div>
+
+    <div class="ofert-1 b3">
+        <div class="ofert-txt">
+            <h3>Ofertas en granos y cereales</h3>
+            <a href="#">Ver detalles</a>
+        </div>
+        <div class="ofert-img">
+            <img src="images/s3.png" alt="Cereales saludables">
+        </div>
+    </div>
+</section>
+</section>
+
+    <main class="products container">
+        <h2>Productos</h2>
+        <main id="productos" class="products container">
+        <div class="box-container" id="lista-1">
+
+            <div class="box">
+                <img src="images/pr1.png" alt="">
+                <div class="product-txt">
+                    <h3>Ades-Leche de Soya</h3>
+                    <p>Bebida vegetal a base de soya, fortificada con vitaminas y minerales. ideal como alternativa a la leche.</p>
+                    <p class="precio">S/. 12.90</p>
+                    <a href="#" class="agregar-carrito btn-3" data-id="1">Agregar al carrito</a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="images/pr2.png" alt="">
+                <div class="product-txt">
+                    <h3>Liozz Natura Fresas Deshidratadas</h3>
+                    <p>Rodajas de fresa deshidratada, naturales y dulces, perfectas como snack o para complementar postres.</p>
+                    <p class="precio">S/. 3.50</p>
+                    <a href="#" class="agregar-carrito btn-3" data-id="2">Agregar al carrito</a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="images/pr3.png" alt="">
+                <div class="product-txt">
+                    <h3>Larín Cero (4 piezas)</h3>
+                    <p>Barras de chocolate rellenas con almendra, sin azúcar añadida, deliciosas y prácticas para llevar.</p>
+                    <p class="precio">S/. 2.70</p>
+                    <a href="#" class="agregar-carrito btn-3" data-id="3">Agregar al carrito</a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="images/pr4.png" alt="">
+                <div class="product-txt">
+                    <h3>Ades Soya con Uva</h3>
+                    <p>Bebida de soya con jugo de uva, refrescante y nutritiva, fuente de calcio y proteínas vegetales.</p>
+                    <p class="precio">S/.12.90</p>
+                    <a href="#" class="agregar-carrito btn-3" data-id="4">Agregar al carrito</a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="images/pr5.png" alt="">
+                <div class="product-txt">
+                    <h3>Gritos V Stick Cero (snack picante)</h3>
+                    <p>Crujientes palitos de maíz con sabor picante, ideales para compartir.</p>
+                    <p class="precio">S/. 2.50</p>
+                    <a href="#" class="agregar-carrito btn-3" data-id="5">Agregar al carrito</a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="images/pr6.png" alt="">
+                <div class="product-txt">
+                    <h3>Nature’s Heart Veggi Chips</h3>
+                    <p>Chips vegetales horneados, ligeros y nutritivos, perfectos como snack saludable.</p>
+                    <p class="precio">S/.3.00</p>
+                    <a href="#" class="agregar-carrito btn-3" data-id="6">Agregar al carrito</a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="images/pr7.png" alt="">
+                <div class="product-txt">
+                    <h3>Gamesa Clásicas Florentinas</h3>
+                    <p>Galletas rellenas con una mezcla de chocolate y nuez, un clásico para la merienda.</p>
+                    <p class="precio">S/. 2.00/p>
+                    <a href="#" class="agregar-carrito btn-3" data-id="7">Agregar al carrito</a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="images/pr8.png" alt="">
+                <div class="product-txt">
+                    <h3>Santa Clara Café Gourmet</h3>
+                    <p>Café molido de calidad premium, con sabor intenso y aroma inconfundible.</p>
+                    <p class="precio">S/. 13.50</p>
+                    <a href="#" class="agregar-carrito btn-3" data-id="8">Agregar al carrito</a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="images/pr9.png" alt="">
+                <div class="product-txt">
+                    <h3>Xocolat Arándano con Chocolate (55% cacao)</h3>
+                    <p>Arándanos cubiertos con chocolate oscuro, balance perfecto entre dulce y ácido.</p>
+                    <p class="precio">S/. 4.90</p>
+                    <a href="#" class="agregar-carrito btn-3" data-id="9">Agregar al carrito</a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="images/pr10.png" alt="">
+                <div class="product-txt">
+                    <h3>Crunch Mazapán (Nestlé)</h3>
+                    <p>Barra de chocolate Crunch rellena de mazapán, crocante y deliciosa.</p>
+                    <p class="precio">S/.5.80</p>
+                    <a href="#" class="agregar-carrito btn-3" data-id="10">Agregar al carrito</a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="images/pr11.png" alt="">
+                <div class="product-txt">
+                    <h3>La Costeña Elote Dorado</h3>
+                    <p>Granos de maíz amarillo en conserva, ideales para ensaladas y guisos.</p>
+                    <p class="precio">S/.6.00</p>
+                    <a href="#" class="agregar-carrito btn-3" data-id="11">Agregar al carrito</a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="images/pr12.png" alt="">
+                <div class="product-txt">
+                    <h3>Nature’s Heart Mix de Frutas Secas</h3>
+                    <p>Mezcla natural de frutas deshidratadas, nutritivas y energéticas.</p>
+                    <p class="precio">S/.7.50</p>
+                    <a href="#" class="agregar-carrito btn-3" data-id="12">Agregar al carrito</a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="images/avena.png" alt="">
+                <div class="product-txt">
+                    <h3>Quaker Avena Familiar (azul)</h3>
+                    <p>Avena tradicional de Quaker en presentación familiar, rica en fibra y energía natural para el desayuno.</p>
+                    <p class="precio">S/. 4.50</p>
+                    <a href="#" class="agregar-carrito btn-3" data-id="13">Agregar al carrito</a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="images/mandarinas.jpg" alt="">
+                <div class="product-txt">
+                    <h3>Mandarinas de Temporada (1kg)</h3>
+                    <p>Jugosas, con alto contenido de vitamina C, cosechadas localmente.</p>
+                    <p class="precio">S/ 6.00</p>
+                    <a href="#" class="agregar-carrito btn-3" data-id="14">Agregar al carrito</a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="images/manzanas.jpg" alt="">
+                <div class="product-txt">
+                    <h3>Manzanas Orgánicas (1kg)</h3>
+                    <p>Crujientes, dulces y libres de pesticidas.</p>
+                    <p class="precio">S/ 8.50</p>
+                    <a href="#" class="agregar-carrito btn-3" data-id="15">Agregar al carrito</a>
+                </div>
+            </div>
+            <div class="box">
+                <img src="images/tomatess.jpg" alt="">
+                <div class="product-txt">
+                    <h3>Tomates Frescos (1kg)</h3>
+                    <p>Ideales para ensaladas y guisos, cultivados sin químicos.</p>
+                    <p class="precio">S/ 5.50</p>
+                    <a href="#" class="agregar-carrito btn-3" data-id="16">Agregar al carrito</a>
+                </div>
+            </div>
+        </div>
+        <div class="btn-2" id="load-more">Cargar Mas</div>
+        </main>
+    </main>
+
+    <section class="testimonial container">
+        <span>Testimoniales</span>
+        <h2>Que opinan nuestros clientes</h2>
+        <div class="testiminial-content">
+            <div class="testimonial-1">
+                <p>"Me encanta comprar en EcoMarket porque siempre encuentro frutas frescas y de gran calidad. Se nota el compromiso con los productos orgánicos y el cuidado del medio ambiente."</p>
+                <img src="images/starts.png" alt="">
+                <h4>Ana López</h4>
+            </div>
+            <div class="testimonial-1">
+                <p>"Excelente servicio, los pedidos llegan puntuales y bien empaquetados. 
+                Recomiendo mucho la avena y la miel, son de una calidad increíble."</p>
+                <img src="images/starts.png" alt="">
+                <h4>Carlos Fernández</h4>
+            </div>
+        </div>
+    </section>
+   <footer class="footer">
+    <footer id="contacto" class="footer">
+    <div class="footer-content container">
+        <div class="link">
+            <h3>EcoMarket</h3>
+            <ul>
+                <li><a href="#">Sobre nosotros</a></li>
+                <li><a href="#">Nuestra misión</a></li>
+                <li><a href="#">Sostenibilidad</a></li>
+                <li><a href="#">Blog</a></li>
+            </ul>
+        </div>
+
+        <div class="link">
+            <h3>Ayuda</h3>
+            <ul>
+                <li><a href="#">Preguntas frecuentes</a></li>
+                <li><a href="#">Política de devoluciones</a></li>
+                <li><a href="#">Envíos y entregas</a></li>
+                <li><a href="#">Atención al cliente</a></li>
+            </ul>
+        </div>
+
+        <div class="link">
+            <h3>Productos</h3>
+            <ul>
+                <li><a href="#">Frutas frescas</a></li>
+                <li><a href="#">Verduras orgánicas</a></li>
+                <li><a href="#">Cereales y granos</a></li>
+                <li><a href="#">Bebidas naturales</a></li>
+            </ul>
+        </div>
+
+        <div class="link">
+            <h3>Contacto</h3>
+            <ul>
+                <li><a href="#">Email: contacto@ecomarket.com</a></li>
+                <li><a href="#">Tel: +51 999 888 777</a></li>
+                <li><a href="#">Ubicación: Piura, Perú</a></li>
+                <li><a href="#">Síguenos en redes</a></li>
+            </ul>
+        </div>
+        
+    </div>
+   </footer>
+</footer>
+
+    <script src="script.js "></script>
+</body>
+</html>
